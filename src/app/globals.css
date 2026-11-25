@@ -1,26 +1,131 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * Deux thèmes, mêmes rôles. Les composants n'emploient que des noms de rôle
+ * (bg, surface, fg, mute, line, accent), jamais une couleur fixe : le thème
+ * clair inverse l'encre et le papier sans toucher au balisage.
+ */
+:root,
+:root[data-theme="dark"] {
+  --bg: #0d0d0d;
+  --surface: #141414;
+  --surface-2: #1b1b1b;
+  --line: #2a2824;
+  --fg: #f0e6d2;
+  --mute: #9a9285;
+  --dim: #5f5a52;
+  /* Le violet du purple team, réservé aux signaux : curseur, prompt, état actif. */
+  --accent: #a898ff;
+  --photo-filter: grayscale(1) contrast(1.18) brightness(0.6);
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --bg: #f3ede2;
+  --surface: #ebe3d5;
+  --surface-2: #e2d8c6;
+  --line: #d3c7b2;
+  --fg: #151311;
+  --mute: #6d6559;
+  --dim: #a69d8e;
+  --accent: #5a45d4;
+  --photo-filter: grayscale(1) contrast(1.05) brightness(0.98);
+  color-scheme: light;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-mute: var(--mute);
+  --color-dim: var(--dim);
+  --color-accent: var(--accent);
+
+  --font-display: var(--font-anton), "Impact", sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--bg);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  overflow-x: clip;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Lettres en contour : le titre géant en porte une couche au-dessus de la photo. */
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--fg);
+}
+
+@media (min-width: 768px) {
+  .text-outline {
+    -webkit-text-stroke-width: 1.5px;
+  }
+}
+
+/* Grain léger, pour que la photo se fonde dans le fond. */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.12;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Trame de points, pour les surfaces « écran » (panneaux de code, cartes projet). */
+.dot-grid {
+  background-image: radial-gradient(color-mix(in oklab, var(--fg) 14%, transparent) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
