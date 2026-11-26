@@ -27,7 +27,8 @@ function preferredLocale(request: NextRequest) {
 
 /** Rafraîchit la session Supabase du tableau de bord (cookies) avant le rendu. */
 async function refreshAdminSession(request: NextRequest, forwardedHeaders: Headers) {
-  let response = NextResponse.next({ request: { headers: forwardedHeaders } });
+  let requestHeaders = forwardedHeaders;
+  let response = NextResponse.next({ request: { headers: requestHeaders } });
   if (!isSupabaseConfigured) return response;
 
   const supabase = createServerClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
@@ -35,7 +36,12 @@ async function refreshAdminSession(request: NextRequest, forwardedHeaders: Heade
       getAll: () => request.cookies.getAll(),
       setAll: (toSet) => {
         toSet.forEach(({ name, value }) => request.cookies.set(name, value));
-        response = NextResponse.next({ request: { headers: forwardedHeaders } });
+        requestHeaders = new Headers(forwardedHeaders);
+        requestHeaders.set(
+          "cookie",
+          request.cookies.getAll().map(({ name, value }) => `${name}=${value}`).join("; "),
+        );
+        response = NextResponse.next({ request: { headers: requestHeaders } });
         toSet.forEach(({ name, value, options }) => response.cookies.set(name, value, options));
       },
     },
@@ -131,6 +137,13 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Pages et API incluses ; les assets usuels et fichiers internes restent exclus.
-  matcher: ["/((?!_next|.*\\.(?:png|jpe?g|webp|avif|gif|ico|svg|css|js|map|woff2?|ttf|eot)$).*)"],
+  matcher: [
+    {
+      source: "/((?!_next|.*\\.(?:png|jpe?g|webp|avif|gif|ico|svg|css|js|map|woff2?|ttf|eot)$).*)",
+      missing: [
+        { type: "header", key: "next-router-prefetch" },
+        { type: "header", key: "purpose", value: "prefetch" },
+      ],
+    },
+  ],
 };

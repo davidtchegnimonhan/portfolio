@@ -50,38 +50,81 @@ export function FormError({ error }: { error?: string }) {
   );
 }
 
+export function actionError(error: unknown) {
+  return error instanceof Error && error.message ? error.message : "Action impossible. Réessaie après actualisation.";
+}
+
 /** Suppression en deux temps, sans boîte de dialogue du navigateur. */
 export function DeleteButton({ onDelete, label = "Supprimer" }: { onDelete: () => Promise<void>; label?: string }) {
   const [armed, setArmed] = useState(false);
+  const [error, setError] = useState("");
   const [pending, startTransition] = useTransition();
   return (
-    <button
-      type="button"
-      disabled={pending}
-      onBlur={() => setArmed(false)}
-      onClick={() => (armed ? startTransition(() => onDelete()) : setArmed(true))}
-      className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-xs transition-colors ${
-        armed ? "bg-red-600 text-white" : "border border-line text-mute hover:border-red-500 hover:text-red-500"
-      }`}
-    >
-      <Trash2 className="h-3.5 w-3.5" />
-      {pending ? "Suppression…" : armed ? "Confirmer" : label}
-    </button>
+    <span className="flex flex-col items-start gap-1">
+      <button
+        type="button"
+        disabled={pending}
+        onBlur={() => setArmed(false)}
+        onClick={() => {
+          if (!armed) {
+            setArmed(true);
+            return;
+          }
+          startTransition(async () => {
+            try {
+              await onDelete();
+              setError("");
+            } catch (cause) {
+              setError(actionError(cause));
+              setArmed(false);
+            }
+          });
+        }}
+        className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-xs transition-colors ${
+          armed ? "bg-red-600 text-white" : "border border-line text-mute hover:border-red-500 hover:text-red-500"
+        }`}
+      >
+        <Trash2 className="h-3.5 w-3.5" />
+        {pending ? "Suppression…" : armed ? "Confirmer" : label}
+      </button>
+      {error && (
+        <span role="alert" className="max-w-48 text-[11px] text-accent">
+          {error}
+        </span>
+      )}
+    </span>
   );
 }
 
 export function PublishToggle({ published, onToggle }: { published: boolean; onToggle: (next: boolean) => Promise<void> }) {
+  const [error, setError] = useState("");
   const [pending, startTransition] = useTransition();
   return (
-    <button
-      type="button"
-      disabled={pending}
-      onClick={() => startTransition(() => onToggle(!published))}
-      className={`rounded-full px-3 py-1 font-mono text-[11px] transition-colors ${
-        published ? "bg-accent/20 text-fg" : "bg-surface-2 text-mute"
-      } disabled:opacity-60`}
-    >
-      {published ? "● publié" : "○ brouillon"}
-    </button>
+    <span className="flex flex-col items-start gap-1">
+      <button
+        type="button"
+        disabled={pending}
+        onClick={() =>
+          startTransition(async () => {
+            try {
+              await onToggle(!published);
+              setError("");
+            } catch (cause) {
+              setError(actionError(cause));
+            }
+          })
+        }
+        className={`rounded-full px-3 py-1 font-mono text-[11px] transition-colors ${
+          published ? "bg-accent/20 text-fg" : "bg-surface-2 text-mute"
+        } disabled:opacity-60`}
+      >
+        {published ? "● publié" : "○ brouillon"}
+      </button>
+      {error && (
+        <span role="alert" className="max-w-48 text-[11px] text-accent">
+          {error}
+        </span>
+      )}
+    </span>
   );
 }

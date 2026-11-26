@@ -27,6 +27,7 @@ export type CertificationRow = {
   verify_url: string | null;
   badge_path: string | null;
   file_path: string | null;
+  expired?: boolean;
 };
 
 export type EventKind = "hackathon" | "competition" | "community" | "campaign" | "association";
@@ -117,8 +118,9 @@ export const getPoems = async () =>
     (row) => JSON.stringify([normalize(row.title), row.kind, row.year, row.body.trim()]),
   );
 
-export const getCertifications = async () =>
-  uniqueBy(
+export const getCertifications = async () => {
+  const now = Date.now();
+  return uniqueBy(
     await readPublished<CertificationRow>(
       "certifications",
       "id,name,issuer,issued_on,expires_on,credential_id,verify_url,badge_path,file_path",
@@ -136,7 +138,11 @@ export const getCertifications = async () =>
         row.issued_on,
         normalize(row.credential_id),
       ]),
-  );
+  ).map((row) => ({
+    ...row,
+    expired: row.expires_on ? new Date(row.expires_on).getTime() < now : false,
+  }));
+};
 
 export const getEvents = async () =>
   uniqueBy(

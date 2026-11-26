@@ -12,27 +12,24 @@ import type {
 /** Version française, qui fixe la forme du dictionnaire. Aucun tiret cadratin. */
 export const fr = {
   meta: {
-    title: "David Tchegnimonhan | Entrepreneur, fondateur d’IT'S et d’ALTYD",
+    title: "David Tchegnimonhan | Étudiant EPITECH Bénin · SOC et sécurité des infrastructures",
     description:
-      "David Tchegnimonhan, entrepreneur béninois, fondateur d’IT'S et d’ALTYD, chrétien fervent et auteur de poèmes. EPITECH, logiciel, IA et cybersécurité.",
+      "Étudiant en informatique à EPITECH Bénin, parcours Tek3 Réseau, David Tchegnimonhan construit des prototypes comme SOC-Lite et apprend la sécurité défensive, le SOC et l’analyse de journaux. Il est fondateur et CEO d’IT'S (Innovation Technologique Sanctuary).",
     keywords: [
       "David Tchegnimonhan",
-      "entrepreneur béninois",
-      "fondateur IT'S",
-      "fondateur ALTYD",
-      "poèmes de David Tchegnimonhan",
-      "poésie chrétienne béninoise",
-      "entrepreneur chrétien",
-      "informatique Bénin",
+      "étudiant EPITECH Bénin",
+      "Tek3 Réseau",
+      "cybersécurité",
+      "SOC",
+      "sécurité des infrastructures",
+      "analyse de journaux",
+      "SIEM",
+      "SOC-Lite",
       "développement logiciel",
       "intelligence artificielle",
-      "cybersécurité Bénin",
-      "cybersécurité défensive",
-      "SOC",
-      "SIEM",
-      "analyse de journaux",
-      "Epitech Bénin",
-      "SOC-Lite",
+      "entrepreneuriat technologique",
+      "IT'S",
+      "Innovation Technologique Sanctuary",
     ],
   },
 
@@ -66,70 +63,70 @@ export const fr = {
   },
 
   hero: {
-    label: ["Cybersécurité", "SOC", "Réseaux"],
+    label: ["Cybersécurité en formation", "SOC", "Réseaux"],
     /** Deuxième ligne du titre géant : ce que je fais, pas un titre que je m'attribue. */
-    tagline: "Cyber & SOC",
-    badge: "Cybersécurité · Linux · Réseaux",
+    tagline: "Comprendre · Construire · Sécuriser",
+    badge: "Cybersécurité en formation · SOC · Réseaux",
     city: "Cotonou, Bénin",
     scroll: "Descendre vers la présentation",
     photoAlt: "Portrait de David Tchegnimonhan",
-    heading: "Étudiant en informatique à EPITECH Bénin, fondateur d’IT'S, intéressé par le développement logiciel, l’intelligence artificielle et la cybersécurité",
+    heading: "Étudiant en informatique à EPITECH Bénin, parcours Réseau, fondateur et CEO d’IT'S et en apprentissage vers le SOC et la sécurité des infrastructures",
   },
 
   about: {
     statement:
-      "Je me forme à la cybersécurité des systèmes et des réseaux, avec un intérêt particulier pour le SOC, l’analyse de journaux et la détection. Mon expérience en développement m’aide à comprendre les applications et services que je veux sécuriser.",
+      "J’étudie l’informatique à EPITECH Bénin, en parcours Réseau. Ce qui m’intéresse d’abord, c’est de comprendre comment une machine, un service et un réseau fonctionnent avant de chercher à les protéger. Le développement me sert de terrain d’apprentissage : quand j’écris un script ou une application, je vois plus clairement les traces, les erreurs de configuration et les points qu’une équipe SOC doit surveiller.",
     intro:
-      "Étudiant en troisième année du Programme Grande École à Epitech Bénin, parcours Réseau. Je développe SOC-Lite, un prototype SIEM qui analyse des journaux Apache et Nginx et repère des tentatives de force brute. Le développement web et logiciel constitue mon socle technique ; la création graphique reste un intérêt complémentaire.",
+      "Mon parcours suit trois étapes : comprendre les systèmes, construire des solutions, puis sécuriser les infrastructures. À EPITECH Bénin, je travaille les bases réseau et système. À travers Python, C, JavaScript, PHP et le web, j’apprends à relier le code aux services exposés. Avec SOC-Lite, je commence à transformer cette compréhension en détection : le prototype analyse des journaux Apache, détecte des tentatives de force brute et reste en cours de développement. Le support Nginx figure dans la roadmap du dépôt. En parallèle, j’ai fondé IT'S (Innovation Technologique Sanctuary), une entreprise technologique qui couvre le développement logiciel et web, l’intelligence artificielle, la cybersécurité, le design graphique, la production vidéo, la formation technologique, la robotique et les produits numériques.",
     quote:
-      "Mon objectif est de contribuer à des équipes de sécurité en reliant compréhension des systèmes, analyse des traces et automatisation de la détection.",
-    offense: "Comprendre l’attaque",
-    defense: "Tenir la défense",
-    offenseItems: ["Reconnaissance", "Exploitation web", "Protocoles", "Élévation"],
-    defenseItems: ["Journalisation", "Détection", "SIEM", "Réponse à incident"],
+      "Mon objectif est de progresser vers des équipes SOC ou vers la sécurité des infrastructures, en apportant une base de développement, une curiosité pour les systèmes et l’habitude de vérifier avant d’affirmer.",
+    offense: "Comprendre le système",
+    defense: "Sécuriser l’infrastructure",
+    offenseItems: ["Systèmes", "Réseaux", "Journalisation", "Configuration"],
+    defenseItems: ["Détection", "SOC", "Durcissement", "Réponse à incident"],
     blocks: [
       {
-        kicker: "Axe actuel",
-        title: "Détecter",
-        meta: "Blue Team · SOC · SIEM",
-        text: "Je travaille l’analyse de journaux, la détection de comportements suspects et la compréhension des réseaux. Avec SOC-Lite, je transforme ces apprentissages en un outil concret de supervision.",
+        kicker: "01 · Comprendre",
+        title: "Les systèmes",
+        meta: "Réseau · Système · Développement",
+        text: "Je commence par le fonctionnement réel : processus, services, flux réseau et traces laissées par une application. Cette base rend la sécurité plus concrète, parce qu’elle permet de distinguer un comportement attendu d’un signal suspect.",
       },
       {
-        kicker: "Socle technique",
-        title: "Construire",
-        meta: "Développement web et logiciel",
-        text: "Mes projets en Python, C, C++, JavaScript et PHP m’ont appris à comprendre le fonctionnement des applications, des services et des données que l’on doit ensuite protéger.",
+        kicker: "02 · Construire",
+        title: "Des solutions",
+        meta: "Python · Web · Prototypes",
+        text: "J’apprends aussi en écrivant. Les projets en Python, C, JavaScript, PHP et TypeScript me servent à comprendre le code, les données et les services que l’on doit ensuite protéger. SOC-Lite est l’exemple le plus direct de ce lien entre développement et sécurité.",
       },
       {
-        kicker: "À terme",
-        title: "Protéger",
-        meta: "IT'S · innovation technologique",
-        text: "IT'S (Innovation Technologique Sanctuary) conçoit des solutions numériques innovantes en développement logiciel, intelligence artificielle et cybersécurité.",
+        kicker: "03 · Sécuriser",
+        title: "Les infrastructures",
+        meta: "SOC · Détection · IT'S",
+        text: "Mon objectif est de me former à la supervision, à l’analyse de journaux et à la protection des infrastructures. Chez IT'S, je sépare les services proposés, les projets réalisés et les ambitions de long terme.",
       },
     ],
   },
 
   experience: {
-    lede: "Innovation technologique, développement logiciel et cybersécurité, puis mes autres expériences.",
+    lede: "Développement, technologies et sécurité : mes expériences et ma formation, sans confondre les projets livrés et les travaux en cours.",
     educationTitle: "Formation",
     items: {
       itsanctuary: {
-        role: "Fondateur, entreprise d’innovation technologique",
+        role: "Fondateur et CEO, IT'S (Innovation Technologique Sanctuary)",
         period: "En cours",
-        place: "IT'S (Innovation Technologique Sanctuary), Cotonou",
-        text: "Entreprise technologique qui conçoit des solutions numériques innovantes dans le développement logiciel, l’intelligence artificielle et la cybersécurité.",
+        place: "Cotonou",
+        text: "Entreprise technologique fondée par David Tchegnimonhan. Ses domaines d’activité couvrent le développement logiciel et web, l’intelligence artificielle, la cybersécurité, le design graphique, la production vidéo, la formation technologique, la robotique et les produits numériques. Je distingue les services proposés, les projets réalisés et les ambitions futures.",
       },
       vartlab: {
         role: "Développeur web et mobile, freelance",
         period: "Depuis août 2026",
         place: "VARTLAB, Abomey-Calavi",
-        text: "Je développe la plateforme interne de suivi et de pilotage de VARTLAB : projets, objectifs, équipes, activités, prospects et clients, zones commerciales et indicateurs de performance, à partir des données réelles de l’entreprise. Front-end, back-end, base de données et intégration des données, avec à terme les données agricoles et les parcelles.",
+        text: "Je développe une plateforme interne de suivi et de pilotage. Modules déclarés en cours : projets, objectifs, équipes, activités, prospects et clients, zones commerciales et indicateurs. Données agricoles et parcelles prévues ensuite. La stack annoncée comprend React, TypeScript, Vite, FastAPI, PostgreSQL, SQLAlchemy, Alembic et Tailwind CSS. Aucune livraison client ni démo publique n’est affirmée ici.",
       },
       mlc: {
         role: "Community manager",
         period: "Février à avril 2026",
         place: "MLC, My English Hub, cabinet de langues",
-        text: "Animation des réseaux sociaux du cabinet : calendrier de publication, visuels et messages pour les fêtes et les temps forts de l’année.",
+        text: "Animation des réseaux sociaux du cabinet : calendrier de publication, visuels et messages pour les temps forts de l’année.",
       },
       moc: {
         role: "Stagiaire développeur web",
@@ -167,19 +164,19 @@ export const fr = {
   },
 
   skills: {
-    lede: "Ce que j’utilise au quotidien, classé par usage.",
+    lede: "Je préfère montrer le contexte plutôt qu’un niveau chiffré : ce qui sert dans mes projets, ce que j’ai rencontré en cours et ce que je continue d’apprendre en sécurité.",
     groups: {
       languages: "Langages & frameworks",
       tools: "Outils",
       design: "Design & création",
-      security: "Cybersécurité",
+      security: "Cybersécurité et systèmes",
     } satisfies Record<SkillGroupId, string>,
     details: {
-      siem: "Parsing de logs Apache et Nginx, détection de force brute",
-      pentest: "En progression, sur la feuille de route ci-dessous",
-      ctf: "Hack The Box, TryHackMe",
+      siem: "Analyse de journaux Apache et détection de force brute dans SOC-Lite ; Nginx prévu dans la roadmap du dépôt.",
+      pentest: "En progression ; les certifications et parcours de pratique sont des objectifs, pas des acquis.",
+      ctf: "Hack The Box et TryHackMe, comme lieux d’entraînement.",
     },
-    roadmap: "Feuille de route",
+    roadmap: "Objectifs de certification",
   },
 
   languages: {
@@ -194,66 +191,66 @@ export const fr = {
   },
 
   projects: {
-    lede: "Projets personnels et projets EPITECH, séparés.",
+    lede: "Projets personnels, projets EPITECH et initiatives professionnelles, présentés avec leur état réel.",
     featured: "Sélection",
     seeAll: "Voir tous les projets",
-    pageLede: "Mes projets personnels, professionnels et EPITECH, complétés par les dépôts GitHub publics marqués « portfolio ».",
-    repo: "Voir le dépôt",
+    pageLede: "Mes projets et initiatives, avec ce qui est vérifiable, ce qui est en cours et ce qui reste à préciser. Les dépôts publics ne sont ajoutés que lorsqu’une URL exacte est vérifiée.",
+    repo: "Voir le dépôt GitHub",
     deployed: "Voir le projet en ligne",
     onRequest: "Détails sur demande",
     article: "Lire l’article",
     highlight: "Projet phare",
     groups: {
-      professional: { label: "Projets professionnels", lede: "Livrés pour des clients, en freelance ou en stage." },
-      personal: { label: "Projets personnels", lede: "Outils, produits et entreprises que je lance moi-même." },
-      epitech: { label: "Projets EPITECH", lede: "Livrés en équipe, dans le cadre du cursus." },
+      professional: { label: "Projets professionnels", lede: "Travaux réalisés dans un cadre professionnel ou de stage, sans affirmation de livraison client non vérifiée." },
+      personal: { label: "Projets personnels", lede: "Outils, prototypes et initiatives personnelles, à des degrés différents d’avancement." },
+      epitech: { label: "Projets EPITECH", lede: "Projets réalisés dans le cadre du cursus ; le rôle personnel précis est indiqué quand il est vérifié." },
     } satisfies Record<ProjectCategory, { label: string; lede: string }>,
     items: {
       "soc-lite": {
-        kind: "SIEM léger",
+        kind: "Prototype de SIEM",
         summary:
-          "Prototype de SIEM pour les structures sans budget SOC : parsing des journaux Apache et Nginx, détection des tentatives de force brute, tableau de bord de supervision.",
+          "Prototype de SIEM léger en Python pour l’analyse de journaux Apache, la détection de force brute par fenêtre glissante et un tableau de bord local Flask et Chart.js. Le dépôt est annoncé en v0.5 ; le support Nginx, les alertes et l’accès API figurent dans la roadmap. Aucune démo publique n’est vérifiée.",
       },
       altyd: {
         kind: "Marque streetwear",
         summary:
-          "Marque de streetwear afro-inspirée fondée à Cotonou, avec une identité de marque, des créations et ses premières ventes. L’ambition est de bâtir une communauté fidèle et d’étendre progressivement la distribution à l’international.",
+          "Marque de streetwear afro-inspirée basée à Cotonou, avec une identité visuelle et des créations. Le rôle exact, les ventes et toute expansion internationale ne sont pas affirmés ici.",
       },
       itsanctuary: {
-        kind: "Entreprise d’innovation technologique",
+        kind: "Entreprise fondée par David",
         summary:
-          "Fondée par David Tchegnimonhan, IT'S conçoit des solutions numériques en développement logiciel, intelligence artificielle et cybersécurité. À long terme, l’ambition est de développer des produits propriétaires et un écosystème d’innovation.",
+          "IT'S (Innovation Technologique Sanctuary) est une entreprise technologique fondée par David Tchegnimonhan, qui en est le fondateur et CEO. Ses domaines couvrent le développement logiciel et web, l’intelligence artificielle, la cybersécurité, le design graphique, la production vidéo, la formation technologique, la robotique et les produits numériques. Il s’agit d’une structure et de services, pas d’un logiciel livré.",
       },
       "password-generator": {
-        kind: "Outil en C",
-        summary: "Générateur de mots de passe écrit en C, en train d’évoluer vers un produit plus large.",
+        kind: "Outil en C, en cours",
+        summary: "GANSINU est un générateur de mots de passe écrit en C, avec évaluation de la robustesse. Le projet est en cours d’évolution.",
       },
       "vartlab-platform": {
-        kind: "Plateforme de pilotage",
+        kind: "Plateforme interne en cours",
         summary:
-          "La plateforme interne de VARTLAB : projets, objectifs, équipes, activités, prospects et clients, zones commerciales et indicateurs, à partir des données réelles de l’entreprise. Front-end React, API REST en FastAPI, PostgreSQL avec SQLAlchemy et Alembic, gestion des utilisateurs, des rôles et des permissions côté serveur.",
+          "Plateforme interne de suivi et de pilotage pour VARTLAB. Modules déclarés en cours : projets, objectifs, équipes, activités, prospects et clients, zones commerciales et indicateurs. Prévu : données agricoles et parcelles. Stack déclarée : React, TypeScript, Vite, FastAPI, PostgreSQL, SQLAlchemy, Alembic et Tailwind CSS. Dépôt, démo et périmètre livré à préciser.",
       },
       zappy: {
-        kind: "Interface graphique",
+        kind: "Client graphique EPITECH",
         summary:
-          "Interface graphique du jeu réseau Zappy : la carte, les ressources et les joueurs affichés à partir du protocole du serveur.",
+          "Interface graphique du jeu réseau Zappy (G-YEP-400) : carte, ressources et joueurs affichés à partir du protocole serveur. Stack déclarée C++ et SFML. Le visuel affiché est un schéma.",
       },
       geoemploi: {
-        kind: "Emploi géolocalisé",
+        kind: "Emploi géolocalisé EPITECH",
         summary:
-          "Mise en relation entre demandeurs d’emploi et employeurs sur une carte. J’ai tenu le front-end : carte Leaflet sur tuiles IGN, design system Tailwind et écrans.",
+          "Mise en relation entre demandeurs d’emploi et employeurs sur une carte. Rôle déclaré : front-end et intégration des services d’adressage. Le nom officiel et la stack sont à harmoniser entre GéoEmploi et GéoEmploi / ChomageGo.",
       },
       dashboard: {
-        kind: "Plateforme de widgets",
-        summary: "Un tableau de bord composé de widgets que chaque utilisateur choisit et configure.",
+        kind: "Module EPITECH",
+        summary: "Tableau de bord composé de widgets choisis et configurés par l’utilisateur. Intitulé officiel, code, rôle personnel et dépôt à préciser ; le visuel affiché est un schéma.",
       },
     } satisfies Record<ProjectId, { kind: string; summary: string }>,
   },
 
   creations: {
-    lede: "Flyers, affiches et identités visuelles.",
+    lede: "Affiches, flyers et identités visuelles conservés dans le portfolio.",
     seeAll: "Voir toutes les créations",
-    pageLede: "Mes créations graphiques : flyers d’événements, affiches et identités visuelles. Cliquez sur un visuel pour l’ouvrir en grand.",
+    pageLede: "Une sélection de visuels : affiches, flyers, supports pour les réseaux sociaux et identités. L’année n’est affichée que lorsqu’elle figure dans les données ; aucun titre ni commanditaire n’est reconstitué. Cliquez sur un visuel pour l’ouvrir en grand.",
     categories: {
       flyers: "Flyers",
       posters: "Affiches",
@@ -269,7 +266,7 @@ export const fr = {
   },
 
   events: {
-    lede: "EPIHACK, hackathons et compétitions : mes expériences collectives en sécurité, technologie et projets.",
+    lede: "Hackathons, compétitions et activités collectives en sécurité, technologie, robotique et communication.",
     kinds: {
       hackathon: "Hackathon",
       competition: "Compétition",
@@ -284,9 +281,10 @@ export const fr = {
   },
 
   certifications: {
-    lede: "Chaque certification se vérifie à la source.",
+    lede: "Deux certifications déclarées, avec leurs identifiants et leurs liens de vérification lorsque disponibles.",
     issued: "Obtenue",
-    expires: "Valide jusqu’au",
+    expires: "Échéance",
+    expired: "Expirée",
     credential: "Identifiant",
     verify: "Vérifier",
     certificate: "Certificat",
@@ -295,13 +293,13 @@ export const fr = {
   },
 
   writing: {
-    lede: "Des poèmes, des textes, et des articles publiés sur Medium.",
+    lede: "Poèmes et textes écrits en français, suivis d’articles publiés sur Medium.",
     poem: "Poème",
     text: "Texte",
     list: "Poèmes",
     poemsLabel: "Poèmes",
     textsLabel: "Textes",
-    note: "",
+    note: "Poèmes et textes écrits en français.",
     articles: "Articles sur Medium",
     readOnMedium: "Lire sur Medium",
     allArticles: "Tous les articles",
@@ -322,18 +320,18 @@ export const fr = {
   },
 
   contact: {
-    lede: "Stage, mission ou question technique : écrivez-moi.",
-    publicProfile: "Profil public",
+    lede: "Stage, collaboration technique ou question : écrivez-moi.",
+    publicProfile: "Voir le profil Hack The Box",
     formTitle: "Écrire un message",
     direct: "Ou directement",
     name: "Nom",
     email: "E-mail",
     subject: "Sujet",
-    subjectPlaceholder: "Stage, mission, collaboration…",
+    subjectPlaceholder: "Stage, collaboration, question technique…",
     message: "Message",
     send: "Envoyer",
     sending: "Envoi…",
-    sent: "Message envoyé. Je vous réponds rapidement.",
+    sent: "Message envoyé. Je vous répondrai après en avoir pris connaissance.",
     privacy: "Message conservé dans le backoffice. Voir la politique de confidentialité.",
     errors: {
       name: "Indiquez votre nom.",

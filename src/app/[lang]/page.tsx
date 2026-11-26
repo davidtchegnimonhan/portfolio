@@ -17,9 +17,6 @@ import { getPortfolioData } from "@/lib/cms";
 import { getCertifications, getEvents, getGalleryItems } from "@/lib/content";
 import { getPortfolioProjects } from "@/lib/github-projects";
 
-/** Filet de sécurité : le tableau de bord invalide aussi la page à chaque modification. */
-export const revalidate = 3600;
-
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();

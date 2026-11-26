@@ -10,16 +10,14 @@ import { getMediumArticles } from "@/lib/medium";
 import { getPortfolioData } from "@/lib/cms";
 import { SITE_URL } from "@/lib/env";
 
-export const revalidate = 3600;
-
 export async function generateMetadata({ params }: PageProps<"/[lang]/writing">): Promise<Metadata> {
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const t = await getDictionary(lang);
-  const description =
-    lang === "fr"
-      ? "Poèmes chrétiens, textes et articles de David Tchegnimonhan, entrepreneur béninois, fondateur d’IT'S et d’ALTYD."
-      : "Christian poems, writing and articles by David Tchegnimonhan, Beninese entrepreneur and founder of IT'S and ALTYD.";
+    const description =
+      lang === "fr"
+        ? "Poèmes chrétiens, textes et articles de David Tchegnimonhan, étudiant en informatique à EPITECH Bénin et fondateur et CEO d’IT'S."
+        : "Christian poems, writing and articles by David Tchegnimonhan, computer science student at EPITECH Benin and founder and CEO of IT'S.";
   return {
     title: t.sections.writing,
     description,

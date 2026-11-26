@@ -6,8 +6,6 @@ import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getGalleryItems } from "@/lib/content";
 
-export const revalidate = 3600;
-
 export async function generateMetadata({ params }: PageProps<"/[lang]/creations">): Promise<Metadata> {
   const { lang } = await params;
   if (!hasLocale(lang)) return {};

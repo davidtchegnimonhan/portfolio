@@ -374,10 +374,12 @@ export async function deleteMessage(id: string) {
   redirect("/admin/messages");
 }
 
-export async function replyToMessage(id: string, _state: ActionState, form: FormData): Promise<ActionState> {
+export async function replyToMessage(_state: ActionState, form: FormData): Promise<ActionState> {
   await requireAdmin();
+  const id = str(form, "message_id");
   const subject = str(form, "subject");
   const body = str(form, "body");
+  if (!id) return failure(form, "Message introuvable.");
   if (!body) return failure(form, "La réponse est vide.");
   if (!isMailerConfigured()) {
     return failure(form, "L’envoi d’e-mails n’est pas configuré (SMTP_USER et SMTP_PASS).");

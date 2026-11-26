@@ -120,14 +120,14 @@ values
     1
   ),
   (
-    'Tekbot',
+    'TEKBOT',
     'association',
     null, null,
     'Epitech Bénin',
-    'Membre',
-    'Member',
-    'L’association robotique d’Epitech Bénin, d’où part la participation au TRC.',
-    'The robotics association of Epitech Benin, where the TRC participation comes from.',
+    'Membre, équipe électromécanique',
+    'Member, electromechanical team',
+    'Association robotique d’Epitech Bénin. J’y ai participé au sein de l’équipe électromécanique.',
+    'Epitech Benin robotics association. I took part in it as part of the electromechanical team.',
     null,
     null,
     8
@@ -203,6 +203,14 @@ values
     null,
     E'J’espère que les miracles, le feu et la puissance ne nous ont pas obsédés et n’ont pas pris la place de l’heure ultime de votre conscience ?\n\nJ’espère que la joie, la douceur, la renommée et la fortune ne nous ont pas fait oublier l’essentiel. Les patriarches ont chanté dans nos oreilles : que la venue du Seigneur est proche.\n\nNous vivons tous nos jours pour ce moment. Nous endurons les épreuves et les tourments à cause d’un espoir éternel, cet espoir merveilleux et glorieux ! Le monde nous considère insensés.\n\nMais bénis sont les « fous », car ils sont sages aux yeux de Dieu et ils verront l’arrivée de Dieu.\n\nLe Seigneur vient ! Et bien que cela semble rusé, la vérité est là : les mortalités seront échangées pour l’immortalité ! Et ce, pour l’éternité !\n\nLe critère est toujours la sainteté. Nous devons vivre pour la justice !\n\nPécheurs, repentez-vous et rejoignez cette troupe ! Croyants, réjouissez-vous ! Nous verrons notre Dieu ! Il nous couronnera et sera notre récompense !\n\nPar conséquent, nous devons redresser nos chemins. Nous devons préparer nos cœurs, car Jésus ne plaisantait pas. Il vient vraiment !\n\nAu clavier, votre serviteur David Tchegnimonhan.',
     5,
+    true
+  ),
+  (
+    'La mangeoire',
+    'prose',
+    null,
+    E'J’ai eu à faire des choix regrettables, mais pas celui de me confier en Celui qui est né dans une étable.\n\nNé dans une mangeoire, Il commençait déjà, depuis ce lieu d’humilité, à bouleverser le monde.\n\nUn monde qui, aujourd’hui encore, se détourne de Lui. Mais Lui ne détourne jamais Son regard de nous.\n\nEt cette mangeoire me rappelle une chose : c’est vers Lui que je dois me tourner pour me nourrir.\n\nCar Celui qui a été couché dans une mangeoire est devenu pour nous le Pain de Vie. Et chaque jour, Il se donne à tous ceux qui soupirent après Lui.\n\nAlors, malgré mes erreurs, mes mauvais choix et mes détours, il y a un choix que je veux continuer à faire :\n\nMe tourner vers Jésus. Me nourrir de Lui. Et ne jamais chercher ailleurs ce que Lui seul peut donner.',
+    6,
     true
   )
 on conflict do nothing;

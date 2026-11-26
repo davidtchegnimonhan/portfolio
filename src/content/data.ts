@@ -122,12 +122,17 @@ export type SpokenLanguageCode = (typeof SPOKEN_LANGUAGES)[number]["code"];
 
 /** Parcours professionnel et formation. Les textes sont dans les dictionnaires. */
 export const EXPERIENCE = [
-  { id: "itsanctuary", org: "IT'S", current: true, stack: ["Développement logiciel", "IA", "Cybersécurité"] },
+  {
+    id: "itsanctuary",
+    org: "IT'S",
+    current: true,
+    stack: ["Développement logiciel et web", "IA", "Cybersécurité", "Design", "Vidéo", "Formation", "Robotique", "Produits numériques"],
+  },
   {
     id: "vartlab",
     org: "VARTLAB",
     current: true,
-    stack: ["React", "TypeScript", "FastAPI", "PostgreSQL", "Tailwind CSS"],
+    stack: ["React", "TypeScript", "Vite", "FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "Tailwind CSS"],
   },
   { id: "mlc", org: "MLC, My English Hub", stack: ["Canva", "Réseaux sociaux"] },
   { id: "moc", org: "Market Options Center", stack: ["PHP", "MySQL", "Tailwind CSS", "Figma"] },
@@ -171,12 +176,12 @@ export const PROJECTS = [
     title: "IT'S",
     category: "personal",
     featured: true,
-    stack: ["SOC", "Monitoring"],
+    stack: ["Développement logiciel", "IA", "Cybersécurité", "Design", "Vidéo", "Formation", "Robotique"],
     visual: "company",
   },
   {
     id: "password-generator",
-    title: "Password Generator",
+    title: "GANSINU",
     category: "personal",
     featured: true,
     stack: ["C"],

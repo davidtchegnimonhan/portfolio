@@ -2,7 +2,7 @@
 
 import { useActionState, useState, useTransition } from "react";
 import { banIp, banIpFromEvent, revokeIpBan, type ActionState } from "@/app/admin/actions";
-import { Field, FormError, inputClass, SubmitButton } from "./ui";
+import { actionError, Field, FormError, inputClass, SubmitButton } from "./ui";
 
 const initialState: ActionState = {};
 
@@ -41,7 +41,15 @@ export function BanIpButton({ ip }: { ip: string }) {
       <button
         type="button"
         disabled={pending || state.ok}
-        onClick={() => startTransition(async () => setState(await banIpFromEvent(ip)))}
+        onClick={() =>
+          startTransition(async () => {
+            try {
+              setState(await banIpFromEvent(ip));
+            } catch (cause) {
+              setState({ error: actionError(cause) });
+            }
+          })
+        }
         className="rounded-full border border-line px-3 py-1.5 text-[11px] text-mute transition-colors hover:border-accent hover:text-fg disabled:opacity-60"
       >
         {pending ? "Blocage…" : state.ok ? "IP bloquée 24 h" : "Bloquer 24 h"}
@@ -59,7 +67,15 @@ export function RevokeIpBanButton({ id }: { id: string }) {
       <button
         type="button"
         disabled={pending || state.ok}
-        onClick={() => startTransition(async () => setState(await revokeIpBan(id)))}
+        onClick={() =>
+          startTransition(async () => {
+            try {
+              setState(await revokeIpBan(id));
+            } catch (cause) {
+              setState({ error: actionError(cause) });
+            }
+          })
+        }
         className="rounded-full border border-line px-3 py-1.5 text-[11px] text-mute transition-colors hover:border-accent hover:text-fg disabled:opacity-60"
       >
         {pending ? "Mise à jour…" : state.ok ? "Blocage levé" : "Lever le blocage"}

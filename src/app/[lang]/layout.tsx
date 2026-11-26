@@ -107,12 +107,15 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         jobTitle: t.hero.heading,
         description:
           lang === "fr"
-            ? "Entrepreneur béninois, fondateur d’IT'S et d’ALTYD, chrétien fervent et auteur de poèmes de foi. Étudiant à EPITECH Bénin, il s’intéresse au développement logiciel, à l’intelligence artificielle et à la cybersécurité."
-            : "Beninese entrepreneur, founder of IT'S and ALTYD, devoted Christian and writer of faith-inspired poetry. An EPITECH Benin student interested in software development, artificial intelligence and cybersecurity.",
+            ? "Étudiant en informatique à EPITECH Bénin, parcours Tek3 Réseau, David Tchegnimonhan travaille sur l’analyse de journaux, la détection et la sécurité des infrastructures. Il construit SOC-Lite comme prototype et se présente en apprentissage, pas comme expert confirmé. Il est fondateur et CEO d’IT'S (Innovation Technologique Sanctuary)."
+            : "A computer science student at EPITECH Benin on the Tek3 Networking track, David Tchegnimonhan works on log analysis, detection and infrastructure security. He builds SOC-Lite as a prototype and presents himself as learning, not as an established expert. He is the founder and CEO of IT'S (Innovation Technologique Sanctuary).",
         worksFor: [{ "@id": itsId }, { "@id": altydId }],
         hasOccupation: {
           "@type": "Occupation",
-          name: lang === "fr" ? "Entrepreneur et étudiant en informatique" : "Entrepreneur and computer science student",
+          name:
+            lang === "fr"
+              ? "Étudiant en informatique, fondateur et CEO d’IT'S"
+              : "Computer science student, founder and CEO of IT'S",
         },
         alumniOf: {
           "@type": "EducationalOrganization",
@@ -129,7 +132,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
           "Log analysis",
           "Computer networks",
           "Entrepreneurship",
-          "Christian poetry",
+          "Technology entrepreneurship",
           "African-inspired streetwear",
         ],
         sameAs: [links.github, links.linkedin, links.hackthebox, links.tryhackme, links.medium],
@@ -141,8 +144,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         alternateName: "Innovation Technologique Sanctuary",
         description:
           lang === "fr"
-            ? "Entreprise technologique fondée par David Tchegnimonhan. IT'S conçoit des solutions numériques en développement logiciel, intelligence artificielle et cybersécurité. Son ambition à long terme est de développer des technologies et un écosystème d’innovation."
-            : "Technology company founded by David Tchegnimonhan. IT'S designs digital solutions in software development, artificial intelligence and cybersecurity, with a long-term ambition to develop technology products and an innovation ecosystem.",
+            ? "Entreprise technologique fondée par David Tchegnimonhan, qui en est le fondateur et CEO. Ses domaines couvrent le développement logiciel et web, l’intelligence artificielle, la cybersécurité, le design graphique, la production vidéo, la formation technologique, la robotique et les produits numériques."
+            : "Technology company founded by David Tchegnimonhan, who is its founder and CEO. Its fields cover software and web development, artificial intelligence, cybersecurity, graphic design, video production, technology training, robotics and digital products.",
         founder: { "@id": personId },
       },
       {
@@ -151,8 +154,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         name: "ALTYD",
         description:
           lang === "fr"
-            ? "Marque entrepreneuriale de mode et de streetwear inspirée par l’Afrique, fondée par David Tchegnimonhan. Son ambition est de construire une identité de marque forte et une communauté, puis de développer sa distribution au-delà des frontières."
-            : "African-inspired fashion and streetwear venture founded by David Tchegnimonhan. Its ambition is to build a distinctive brand and community, then expand distribution beyond its home market.",
+            ? "Marque de streetwear afro-inspirée basée à Cotonou, avec une identité visuelle et des créations."
+            : "African-inspired streetwear brand based in Cotonou, with a visual identity and original designs.",
         founder: { "@id": personId },
       },
     ],

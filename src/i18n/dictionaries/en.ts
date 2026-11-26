@@ -2,27 +2,24 @@ import type { Dictionary } from "./fr";
 
 export const en: Dictionary = {
   meta: {
-    title: "David Tchegnimonhan | Entrepreneur, Founder of IT'S and ALTYD",
+    title: "David Tchegnimonhan | EPITECH Benin student · SOC and infrastructure security",
     description:
-      "David Tchegnimonhan, Beninese entrepreneur, founder of IT'S and ALTYD, devoted Christian and poet. EPITECH student focused on software, AI and cybersecurity.",
+      "A computer science student at EPITECH Benin on the Tek3 Networking track, David Tchegnimonhan builds prototypes such as SOC-Lite and is learning defensive security, SOC work and log analysis. He is the founder and CEO of IT'S (Innovation Technologique Sanctuary).",
     keywords: [
       "David Tchegnimonhan",
-      "Beninese entrepreneur",
-      "IT'S founder",
-      "ALTYD founder",
-      "David Tchegnimonhan poems",
-      "Christian poetry Benin",
-      "Christian entrepreneur",
-      "computer science Benin",
+      "EPITECH Benin student",
+      "Tek3 Networking",
+      "cybersecurity",
+      "SOC",
+      "infrastructure security",
+      "log analysis",
+      "SIEM",
+      "SOC-Lite",
       "software development",
       "artificial intelligence",
-      "cybersecurity Benin",
-      "defensive cybersecurity",
-      "SOC",
-      "SIEM",
-      "log analysis",
-      "Epitech Benin",
-      "SOC-Lite",
+      "technology entrepreneurship",
+      "IT'S",
+      "Innovation Technologique Sanctuary",
     ],
   },
 
@@ -56,75 +53,75 @@ export const en: Dictionary = {
   },
 
   hero: {
-    label: ["Cybersecurity", "SOC", "Networking"],
-    tagline: "Cyber & SOC",
-    badge: "Cybersecurity · Linux · Networking",
+    label: ["Cybersecurity (in training)", "SOC", "Networking"],
+    tagline: "Understand · Build · Secure",
+    badge: "Cybersecurity (in training) · SOC · Networking",
     city: "Cotonou, Benin",
     scroll: "Scroll to the introduction",
     photoAlt: "Portrait of David Tchegnimonhan",
-    heading: "EPITECH Benin computer science student and founder of IT'S, interested in software development, artificial intelligence and cybersecurity",
+    heading: "A computer science student at EPITECH Benin on the Networking track, founder and CEO of IT'S and learning toward SOC and infrastructure security",
   },
 
   about: {
     statement:
-      "I am training in systems and network security, with a particular interest in SOC work, log analysis and detection. My software development experience helps me understand the applications and services I want to secure.",
+      "I study computer science at EPITECH Benin on the Networking track. My first interest is understanding how a machine, a service and a network work before trying to protect them. Development gives me a practical way to learn: when I write a script or an application, I see more clearly the traces, the configuration mistakes and the points a SOC team needs to watch.",
     intro:
-      "A third-year student in the Grande École program at Epitech Benin, specializing in networking. I am building SOC-Lite, a SIEM prototype that analyzes Apache and Nginx logs and detects brute-force attempts. Web and software development are my technical foundation; graphic design is a complementary interest.",
+      "My path follows three steps: understand systems, build solutions, then secure infrastructures. At EPITECH Benin, I work on networking and system fundamentals. Through Python, C, JavaScript, PHP and the web, I learn to connect code with the services that are exposed. With SOC-Lite, I am starting to turn that understanding into detection: the prototype parses Apache logs, detects brute-force attempts and remains a work in progress. Nginx support is listed in the repository roadmap. Alongside this, I founded IT'S (Innovation Technologique Sanctuary), a technology company covering software and web development, artificial intelligence, cybersecurity, graphic design, video production, technology training, robotics and digital products.",
     quote:
-      "My goal is to contribute to security teams by connecting systems knowledge, log analysis and detection automation.",
-    offense: "Understand the attack",
-    defense: "Hold the defense",
-    offenseItems: ["Reconnaissance", "Web exploitation", "Protocols", "Escalation"],
-    defenseItems: ["Logging", "Detection", "SIEM", "Incident response"],
+      "My goal is to move toward SOC teams or infrastructure security, bringing a development foundation, curiosity about systems and the habit of checking before claiming.",
+    offense: "Understand the system",
+    defense: "Secure the infrastructure",
+    offenseItems: ["Systems", "Networks", "Logging", "Configuration"],
+    defenseItems: ["Detection", "SOC", "Hardening", "Incident response"],
     blocks: [
       {
-        kicker: "Current focus",
-        title: "Detect",
-        meta: "Blue Team · SOC · SIEM",
-        text: "I am working on log analysis, suspicious behavior detection and networking fundamentals. With SOC-Lite, I turn that learning into a practical monitoring tool.",
+        kicker: "01 · Understand",
+        title: "Systems",
+        meta: "Networking · Systems · Development",
+        text: "I start with how things actually work: processes, services, network flows and the traces applications leave behind. That foundation makes security more concrete because it helps separate expected behaviour from a suspicious signal.",
       },
       {
-        kicker: "Technical foundation",
-        title: "Build",
-        meta: "Web and software development",
-        text: "Projects in Python, C, C++, JavaScript and PHP taught me how to understand the applications, services and data that security teams need to protect.",
+        kicker: "02 · Build",
+        title: "Solutions",
+        meta: "Python · Web · Prototypes",
+        text: "I also learn by writing code. Projects in Python, C, JavaScript, PHP and TypeScript help me understand code, data and services that later need protection. SOC-Lite is the clearest example of that link between development and security.",
       },
       {
-        kicker: "Long-term goal",
-        title: "Protect",
-        meta: "IT'S · technology innovation",
-        text: "IT'S (Innovation Technologique Sanctuary) designs innovative digital solutions in software development, artificial intelligence and cybersecurity.",
+        kicker: "03 · Secure",
+        title: "Infrastructures",
+        meta: "SOC · Detection · IT'S",
+        text: "My goal is to train for monitoring, log analysis and infrastructure protection. At IT'S, I separate services offered, projects completed and long-term ambitions.",
       },
     ],
   },
 
   experience: {
-    lede: "Technology innovation, software development and cybersecurity, followed by other experience.",
+    lede: "Development, technology and security: my experience and education, keeping completed work separate from work in progress.",
     educationTitle: "Education",
     items: {
       itsanctuary: {
-        role: "Founder, technology company",
+        role: "Founder and CEO, IT'S (Innovation Technologique Sanctuary)",
         period: "Ongoing",
-        place: "IT'S (Innovation Technologique Sanctuary), Cotonou",
-        text: "A technology company designing innovative digital solutions across software development, artificial intelligence and cybersecurity.",
+        place: "Cotonou",
+        text: "Technology company founded by David Tchegnimonhan. Its fields of activity cover software and web development, artificial intelligence, cybersecurity, graphic design, video production, technology training, robotics and digital products. I separate services offered, projects completed and future ambitions.",
       },
       vartlab: {
         role: "Web and mobile developer, freelance",
         period: "Since August 2026",
         place: "VARTLAB, Abomey-Calavi",
-        text: "I build VARTLAB's internal tracking and steering platform: projects, goals, teams, activities, prospects and clients, commercial areas and performance indicators, from the company's real data. Front end, back end, database and data integration, with farming data and plots to come.",
+        text: "I am building an internal tracking and steering platform. Modules declared as in progress: projects, goals, teams, activities, prospects and clients, commercial areas and indicators. Planned next: farming data and plots. The declared stack includes React, TypeScript, Vite, FastAPI, PostgreSQL, SQLAlchemy, Alembic and Tailwind CSS. No client delivery or public demo is claimed here.",
       },
       mlc: {
         role: "Community manager",
         period: "February to April 2026",
         place: "MLC, My English Hub, language school",
-        text: "Running the school's social media: publishing calendar, visuals and messages for holidays and key moments of the year.",
+        text: "Ran the school's social media: publishing calendar, visuals and messages for key moments of the year.",
       },
       moc: {
         role: "Web development intern",
         period: "July to November 2025",
         place: "Market Options Center, Abomey-Calavi",
-        text: "Five months of web development in a customer service company: from the Figma mockup to the served page, PHP templates, MySQL database and Tailwind CSS layout. Shipping for someone other than yourself, with feedback to integrate and deadlines that do not move.",
+        text: "A five-month web development internship: implementing Figma mockups with PHP, MySQL and Tailwind CSS.",
       },
     },
     education: {
@@ -156,19 +153,19 @@ export const en: Dictionary = {
   },
 
   skills: {
-    lede: "What I use day to day, grouped by purpose.",
+    lede: "I prefer showing context rather than a numeric level: what I use in projects, what I have encountered in coursework and what I am still learning in security.",
     groups: {
       languages: "Languages & frameworks",
       tools: "Tools",
       design: "Design & creative",
-      security: "Cybersecurity",
+      security: "Cybersecurity and systems",
     },
     details: {
-      siem: "Apache and Nginx log parsing, brute force detection",
-      pentest: "In progress, following the roadmap below",
-      ctf: "Hack The Box, TryHackMe",
+      siem: "Apache log analysis and brute-force detection in SOC-Lite; Nginx is listed in the repository roadmap.",
+      pentest: "In progress; certifications and practice paths are goals, not achievements.",
+      ctf: "Hack The Box and TryHackMe as places to practise.",
     },
-    roadmap: "Roadmap",
+    roadmap: "Certification goals",
   },
 
   languages: {
@@ -183,66 +180,66 @@ export const en: Dictionary = {
   },
 
   projects: {
-    lede: "Personal projects and EPITECH projects, kept apart.",
+    lede: "Personal projects, EPITECH projects and professional initiatives, shown with their actual state.",
     featured: "Selection",
     seeAll: "See all projects",
-    pageLede: "My personal, professional and EPITECH projects, alongside public GitHub repositories tagged “portfolio”.",
-    repo: "View repository",
+    pageLede: "My projects and initiatives, with what can be verified, what is in progress and what still needs detail. Public repositories are added only when an exact URL has been verified.",
+    repo: "View GitHub repository",
     deployed: "View live project",
     onRequest: "Details on request",
     article: "Read the article",
     highlight: "Flagship",
     groups: {
-      professional: { label: "Client projects", lede: "Shipped for clients, freelance or during an internship." },
-      personal: { label: "Personal projects", lede: "Tools, products and companies I start on my own." },
-      epitech: { label: "EPITECH projects", lede: "Shipped as a team, as part of the curriculum." },
+      professional: { label: "Professional projects", lede: "Work carried out in a professional or internship setting, without claiming client delivery that cannot be verified." },
+      personal: { label: "Personal projects", lede: "Personal tools, prototypes and initiatives at different stages of progress." },
+      epitech: { label: "EPITECH projects", lede: "Projects completed as part of the curriculum; the precise personal role is stated only when verified." },
     },
     items: {
       "soc-lite": {
-        kind: "Lightweight SIEM",
+        kind: "SIEM prototype",
         summary:
-          "A SIEM prototype for organizations with no SOC budget: Apache and Nginx log parsing, brute force detection, a monitoring dashboard.",
+          "A lightweight Python SIEM prototype for parsing Apache logs, detecting brute-force attempts with a sliding window and displaying results in a local Flask and Chart.js dashboard. The repository describes v0.5; Nginx support, alerts and API access are on the roadmap. No public demo has been verified.",
       },
       altyd: {
         kind: "Streetwear brand",
         summary:
-          "An African-inspired streetwear brand founded in Cotonou, with a distinct identity, original designs and its first sales. Its ambition is to build a loyal community and gradually expand distribution internationally.",
+          "An African-inspired streetwear brand based in Cotonou, with a visual identity and original designs. The exact role, sales and any international expansion are not claimed here.",
       },
       itsanctuary: {
-        kind: "Technology innovation company",
+        kind: "Company founded by David",
         summary:
-          "Founded by David Tchegnimonhan, IT'S designs digital solutions in software development, artificial intelligence and cybersecurity. Its long-term ambition is to develop proprietary products and an innovation ecosystem.",
+          "IT'S (Innovation Technologique Sanctuary) is a technology company founded by David Tchegnimonhan, who is its founder and CEO. Its fields cover software and web development, artificial intelligence, cybersecurity, graphic design, video production, technology training, robotics and digital products. This is a company and a set of services, not a delivered software product.",
       },
       "password-generator": {
-        kind: "C tool",
-        summary: "A password generator written in C, evolving into a broader product.",
+        kind: "C tool, in progress",
+        summary: "GANSINU is a password generator written in C with strength evaluation. The project is still evolving.",
       },
       "vartlab-platform": {
-        kind: "Steering platform",
+        kind: "Internal platform, in progress",
         summary:
-          "VARTLAB's internal platform: projects, goals, teams, activities, prospects and clients, commercial areas and indicators, from the company's real data. React front end, REST API in FastAPI, PostgreSQL with SQLAlchemy and Alembic, user, role and permission management on the server side.",
+          "An internal tracking and steering platform for VARTLAB. Modules declared as in progress: projects, goals, teams, activities, prospects and clients, commercial areas and indicators. Planned: farming data and plots. Declared stack: React, TypeScript, Vite, FastAPI, PostgreSQL, SQLAlchemy, Alembic and Tailwind CSS. Repository, demo and delivered scope need detail.",
       },
       zappy: {
-        kind: "Graphical client",
+        kind: "EPITECH graphical client",
         summary:
-          "The graphical interface of the Zappy network game: map, resources and players rendered from the server protocol.",
+          "Graphical interface for the Zappy network game (G-YEP-400): map, resources and players rendered from the server protocol. Declared stack: C++ and SFML. The current visual is a diagram.",
       },
       geoemploi: {
-        kind: "Location-based jobs",
+        kind: "EPITECH location-based jobs",
         summary:
-          "Connecting job seekers and employers on a map. I owned the front end: Leaflet map on IGN tiles, Tailwind design system and screens.",
+          "Connecting job seekers and employers on a map. Declared role: front end and integration of address services. The official name and stack need alignment between GéoEmploi and GéoEmploi / ChomageGo.",
       },
       dashboard: {
-        kind: "Widget platform",
-        summary: "A dashboard made of widgets that each user picks and configures.",
+        kind: "EPITECH module",
+        summary: "A dashboard made of widgets that each user picks and configures. Official title, code, personal role and repository need detail; the current visual is a diagram.",
       },
     },
   },
 
   creations: {
-    lede: "Flyers, posters and visual identities.",
+    lede: "Posters, flyers and visual identities kept in the portfolio.",
     seeAll: "See all creations",
-    pageLede: "My graphic work: event flyers, posters and visual identities. Click a visual to open it full size.",
+    pageLede: "A selection of visuals: posters, flyers, social media assets and identities. The year is shown only when it exists in the data; no title or client is reconstructed. Click a visual to open it full size.",
     categories: {
       flyers: "Flyers",
       posters: "Posters",
@@ -258,7 +255,7 @@ export const en: Dictionary = {
   },
 
   events: {
-    lede: "EPIHACK, hackathons and competitions: collaborative work across security, technology and product projects.",
+    lede: "Hackathons, competitions and collective activities across security, technology, robotics and communication.",
     kinds: {
       hackathon: "Hackathon",
       competition: "Competition",
@@ -273,9 +270,10 @@ export const en: Dictionary = {
   },
 
   certifications: {
-    lede: "Every certification can be verified at the source.",
+    lede: "Two declared certifications, with their credential IDs and verification links when available.",
     issued: "Earned",
-    expires: "Valid until",
+    expires: "Expiry date",
+    expired: "Expired",
     credential: "Credential ID",
     verify: "Verify",
     certificate: "Certificate",
@@ -284,13 +282,13 @@ export const en: Dictionary = {
   },
 
   writing: {
-    lede: "Poems, texts, and articles published on Medium.",
+    lede: "Poems and texts written in French, plus articles published on Medium.",
     poem: "Poem",
     text: "Text",
     list: "Poems",
     poemsLabel: "Poems",
     textsLabel: "Texts",
-    note: "Poems are written in French.",
+    note: "Poems and texts are written in French.",
     articles: "Articles on Medium",
     readOnMedium: "Read on Medium",
     allArticles: "All articles",
@@ -311,18 +309,18 @@ export const en: Dictionary = {
   },
 
   contact: {
-    lede: "Internship, freelance work or a technical question: write to me.",
-    publicProfile: "Public profile",
+    lede: "Internship, technical collaboration or a question: write to me.",
+    publicProfile: "View Hack The Box profile",
     formTitle: "Send a message",
     direct: "Or directly",
     name: "Name",
     email: "Email",
     subject: "Subject",
-    subjectPlaceholder: "Internship, project, collaboration…",
+    subjectPlaceholder: "Internship, collaboration, technical question…",
     message: "Message",
     send: "Send",
     sending: "Sending…",
-    sent: "Message sent. I will get back to you soon.",
+    sent: "Message sent. I will reply once I have read it.",
     privacy: "Messages stay in the back office. See the privacy policy.",
     errors: {
       name: "Please enter your name.",

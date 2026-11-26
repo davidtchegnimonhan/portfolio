@@ -50,6 +50,11 @@ export default function Certifications({ lang, certifications, t, title, roadmap
                 <div className="flex min-w-0 flex-1 flex-col">
                   <p className="font-mono text-xs text-accent">{certification.issuer}</p>
                   <h3 className="mt-2 text-2xl leading-tight md:text-[1.7rem]">{certification.name}</h3>
+                  {certification.expired && certification.expires_on && (
+                    <p className="mt-2 font-mono text-[11px] text-accent">
+                      {t.expired} · {formatDate(certification.expires_on, lang)}
+                    </p>
+                  )}
                   <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 font-mono text-[11px] text-mute">
                     {certification.issued_on && (
                       <>

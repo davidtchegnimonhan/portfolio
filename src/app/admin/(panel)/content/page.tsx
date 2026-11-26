@@ -24,7 +24,8 @@ export default async function ContentPage() {
     return {
       key,
       label: LABELS[key as keyof typeof LABELS],
-      content: JSON.stringify(stored?.content ?? fallback, null, 2),
+      value: (stored?.content ?? fallback) as EditableDocument["value"],
+      template: fallback as EditableDocument["template"],
       updatedAt: stored?.updated_at ?? null,
     };
   });
@@ -33,9 +34,9 @@ export default async function ContentPage() {
     <>
       <PageTitle title="Contenus du site" command="edit content" />
       <div className="mb-6 max-w-3xl rounded-2xl border border-line bg-surface p-4 text-sm leading-relaxed text-mute">
-        Le site combine les dictionnaires bilingues et les listes de contenu avec les sections déjà gérées dans le
-        backoffice. Les changements sont validés avant publication ; garde une copie de tes documents avant les
-        modifications importantes.
+        Modifie les informations du site avec des champs simples : choisis un document puis une section. Les listes
+        acceptent l’ajout et la suppression d’éléments. Un mode avancé reste disponible pour les utilisateurs à l’aise
+        avec le JSON. Les changements sont validés avant publication.
       </div>
       <section className="rounded-3xl border border-line bg-surface p-5 md:p-7">
         <ContentDocuments documents={documents} />
